@@ -1,29 +1,8 @@
 {
-  "last_updated": "2026-12-10T07:36:07.905714Z",
+  "last_updated": "2026-12-18T11:10:53.727715Z",
   "bans": [
     {
-      "country": "czech republic",
-      "start": "2026-11-01T13:00:00",
-      "end": "2026-11-01T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "france",
-      "start": "2026-11-01T00:00:00",
-      "end": "2026-11-01T22:00:00",
-      "regional": false,
-      "info": "Bank Holiday: All Saints Day"
-    },
-    {
-      "country": "croatia",
-      "start": "2026-11-01T14:00:00",
-      "end": "2026-11-01T23:00:00",
-      "regional": false,
-      "info": "Bank Holiday: All Saints Day"
-    },
-    {
-      "country": "austria",
+      "country": "germany",
       "start": "2026-11-01T00:00:00",
       "end": "2026-11-01T22:00:00",
       "regional": false,
@@ -37,13 +16,6 @@
       "info": "Bank Holiday: All Saints Day"
     },
     {
-      "country": "germany",
-      "start": "2026-11-01T00:00:00",
-      "end": "2026-11-01T22:00:00",
-      "regional": false,
-      "info": "Bank Holiday: All Saints Day"
-    },
-    {
       "country": "poland",
       "start": "2026-11-01T08:00:00",
       "end": "2026-11-01T22:00:00",
@@ -51,7 +23,28 @@
       "info": "Bank Holiday: All Saints Day"
     },
     {
-      "country": "hungary",
+      "country": "france",
+      "start": "2026-11-01T00:00:00",
+      "end": "2026-11-01T22:00:00",
+      "regional": false,
+      "info": "Bank Holiday: All Saints Day"
+    },
+    {
+      "country": "czech republic",
+      "start": "2026-11-01T13:00:00",
+      "end": "2026-11-01T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "croatia",
+      "start": "2026-11-01T14:00:00",
+      "end": "2026-11-01T23:00:00",
+      "regional": false,
+      "info": "Bank Holiday: All Saints Day"
+    },
+    {
+      "country": "austria",
       "start": "2026-11-01T00:00:00",
       "end": "2026-11-01T22:00:00",
       "regional": false,
@@ -77,6 +70,13 @@
       "end": "2026-11-01T23:59:00",
       "regional": false,
       "info": "Sunday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2026-11-01T00:00:00",
+      "end": "2026-11-01T22:00:00",
+      "regional": false,
+      "info": "Bank Holiday: All Saints Day"
     },
     {
       "country": "italy",
@@ -219,18 +219,18 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "luxembourg",
-      "start": "2026-11-10T21:30:00",
-      "end": "2026-11-10T23:59:00",
-      "regional": false,
-      "info": "in the direction of France"
-    },
-    {
       "country": "france",
       "start": "2026-11-10T22:00:00",
       "end": "2026-11-10T23:59:00",
       "regional": false,
       "info": "Sunday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2026-11-10T21:30:00",
+      "end": "2026-11-10T23:59:00",
+      "regional": false,
+      "info": "in the direction of France"
     },
     {
       "country": "poland",
@@ -457,11 +457,11 @@
       "info": "Saturday regular ban"
     },
     {
-      "country": "switzerland",
+      "country": "hungary",
       "start": "2026-11-22T00:00:00",
-      "end": "2026-11-22T23:59:00",
-      "regional": false,
-      "info": "Sunday regular ban"
+      "end": "2026-11-22T22:00:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
     },
     {
       "country": "liechtenstein",
@@ -478,11 +478,11 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "hungary",
+      "country": "switzerland",
       "start": "2026-11-22T00:00:00",
-      "end": "2026-11-22T22:00:00",
-      "regional": true,
-      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+      "end": "2026-11-22T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
     },
     {
       "country": "slovenia",
@@ -534,13 +534,6 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "hungary",
-      "start": "2026-11-28T22:00:00",
-      "end": "2026-11-28T23:59:00",
-      "regional": false,
-      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
-    },
-    {
       "country": "liechtenstein",
       "start": "2026-11-28T22:00:00",
       "end": "2026-11-28T23:59:00",
@@ -550,6 +543,13 @@
     {
       "country": "france",
       "start": "2026-11-28T22:00:00",
+      "end": "2026-11-28T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2026-11-28T15:00:00",
       "end": "2026-11-28T23:59:00",
       "regional": false,
       "info": "Saturday regular ban"
@@ -569,13 +569,6 @@
       "info": "in the direction of Germany"
     },
     {
-      "country": "austria",
-      "start": "2026-11-28T15:00:00",
-      "end": "2026-11-28T23:59:00",
-      "regional": false,
-      "info": "Saturday regular ban"
-    },
-    {
       "country": "switzerland",
       "start": "2026-11-28T22:00:00",
       "end": "2026-11-28T23:59:00",
@@ -583,11 +576,18 @@
       "info": "Saturday regular ban"
     },
     {
-      "country": "slovenia",
-      "start": "2026-11-29T08:00:00",
+      "country": "hungary",
+      "start": "2026-11-28T22:00:00",
+      "end": "2026-11-28T23:59:00",
+      "regional": false,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "slovakia",
+      "start": "2026-11-29T06:00:00",
       "end": "2026-11-29T22:00:00",
-      "regional": true,
-      "info": "Driving ban on certain roads"
+      "regional": false,
+      "info": "Sunday regular ban"
     },
     {
       "country": "switzerland",
@@ -618,11 +618,11 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "luxembourg",
-      "start": "2026-11-29T00:00:00",
-      "end": "2026-11-29T21:45:00",
-      "regional": false,
-      "info": "Sunday regular ban"
+      "country": "slovenia",
+      "start": "2026-11-29T08:00:00",
+      "end": "2026-11-29T22:00:00",
+      "regional": true,
+      "info": "Driving ban on certain roads"
     },
     {
       "country": "austria",
@@ -646,6 +646,13 @@
       "info": "Sunday regular ban"
     },
     {
+      "country": "luxembourg",
+      "start": "2026-11-29T00:00:00",
+      "end": "2026-11-29T21:45:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
       "country": "germany",
       "start": "2026-11-29T00:00:00",
       "end": "2026-11-29T22:00:00",
@@ -658,13 +665,6 @@
       "end": "2026-11-29T22:00:00",
       "regional": true,
       "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions."
-    },
-    {
-      "country": "slovakia",
-      "start": "2026-11-29T06:00:00",
-      "end": "2026-11-29T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
     },
     {
       "country": "romania",
@@ -681,27 +681,6 @@
       "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
     },
     {
-      "country": "luxembourg",
-      "start": "2026-12-05T21:30:00",
-      "end": "2026-12-05T23:59:00",
-      "regional": false,
-      "info": "in the direction of France"
-    },
-    {
-      "country": "liechtenstein",
-      "start": "2026-12-05T22:00:00",
-      "end": "2026-12-05T23:59:00",
-      "regional": false,
-      "info": "Saturday regular ban"
-    },
-    {
-      "country": "hungary",
-      "start": "2026-12-05T22:00:00",
-      "end": "2026-12-05T23:59:00",
-      "regional": false,
-      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
-    },
-    {
       "country": "switzerland",
       "start": "2026-12-05T22:00:00",
       "end": "2026-12-05T23:59:00",
@@ -714,6 +693,20 @@
       "end": "2026-12-05T23:59:00",
       "regional": false,
       "info": "in the direction of Germany"
+    },
+    {
+      "country": "hungary",
+      "start": "2026-12-05T22:00:00",
+      "end": "2026-12-05T23:59:00",
+      "regional": false,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "luxembourg",
+      "start": "2026-12-05T21:30:00",
+      "end": "2026-12-05T23:59:00",
+      "regional": false,
+      "info": "in the direction of France"
     },
     {
       "country": "france",
@@ -730,8 +723,50 @@
       "info": "Saturday regular ban"
     },
     {
-      "country": "france",
+      "country": "liechtenstein",
+      "start": "2026-12-05T22:00:00",
+      "end": "2026-12-05T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "slovenia",
+      "start": "2026-12-06T08:00:00",
+      "end": "2026-12-06T22:00:00",
+      "regional": true,
+      "info": "Driving ban on certain roads"
+    },
+    {
+      "country": "liechtenstein",
       "start": "2026-12-06T00:00:00",
+      "end": "2026-12-06T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "italy",
+      "start": "2026-12-06T09:00:00",
+      "end": "2026-12-06T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2026-12-06T00:00:00",
+      "end": "2026-12-06T22:00:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "switzerland",
+      "start": "2026-12-06T00:00:00",
+      "end": "2026-12-06T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "slovakia",
+      "start": "2026-12-06T06:00:00",
       "end": "2026-12-06T22:00:00",
       "regional": false,
       "info": "Sunday regular ban"
@@ -751,15 +786,15 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "liechtenstein",
+      "country": "france",
       "start": "2026-12-06T00:00:00",
-      "end": "2026-12-06T23:59:00",
+      "end": "2026-12-06T22:00:00",
       "regional": false,
       "info": "Sunday regular ban"
     },
     {
-      "country": "italy",
-      "start": "2026-12-06T09:00:00",
+      "country": "czech republic",
+      "start": "2026-12-06T13:00:00",
       "end": "2026-12-06T22:00:00",
       "regional": false,
       "info": "Sunday regular ban"
@@ -772,53 +807,11 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "hungary",
-      "start": "2026-12-06T00:00:00",
-      "end": "2026-12-06T22:00:00",
-      "regional": true,
-      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
-    },
-    {
-      "country": "switzerland",
-      "start": "2026-12-06T00:00:00",
-      "end": "2026-12-06T23:59:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "slovenia",
-      "start": "2026-12-06T08:00:00",
-      "end": "2026-12-06T22:00:00",
-      "regional": true,
-      "info": "Driving ban on certain roads"
-    },
-    {
-      "country": "czech republic",
-      "start": "2026-12-06T13:00:00",
-      "end": "2026-12-06T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "slovakia",
-      "start": "2026-12-06T06:00:00",
-      "end": "2026-12-06T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
       "country": "italy",
       "start": "2026-12-08T09:00:00",
       "end": "2026-12-08T22:00:00",
       "regional": false,
       "info": "Bank holiday: Immaculate Conception"
-    },
-    {
-      "country": "hungary",
-      "start": "2026-12-12T22:00:00",
-      "end": "2026-12-12T23:59:00",
-      "regional": false,
-      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
     },
     {
       "country": "switzerland",
@@ -835,11 +828,11 @@
       "info": "in the direction of Germany"
     },
     {
-      "country": "liechtenstein",
-      "start": "2026-12-12T22:00:00",
+      "country": "luxembourg",
+      "start": "2026-12-12T21:30:00",
       "end": "2026-12-12T23:59:00",
       "regional": false,
-      "info": "Saturday regular ban"
+      "info": "in the direction of France"
     },
     {
       "country": "france",
@@ -856,35 +849,56 @@
       "info": "Saturday regular ban"
     },
     {
-      "country": "luxembourg",
-      "start": "2026-12-12T21:30:00",
+      "country": "hungary",
+      "start": "2026-12-12T22:00:00",
       "end": "2026-12-12T23:59:00",
       "regional": false,
-      "info": "in the direction of France"
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2026-12-12T22:00:00",
+      "end": "2026-12-12T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2026-12-13T00:00:00",
+      "end": "2026-12-13T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2026-12-13T00:00:00",
+      "end": "2026-12-13T22:00:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "switzerland",
+      "start": "2026-12-13T00:00:00",
+      "end": "2026-12-13T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "slovenia",
+      "start": "2026-12-13T08:00:00",
+      "end": "2026-12-13T22:00:00",
+      "regional": true,
+      "info": "Driving ban on certain roads"
+    },
+    {
+      "country": "slovakia",
+      "start": "2026-12-13T06:00:00",
+      "end": "2026-12-13T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
     },
     {
       "country": "germany",
-      "start": "2026-12-13T00:00:00",
-      "end": "2026-12-13T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "austria",
-      "start": "2026-12-13T00:00:00",
-      "end": "2026-12-13T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "czech republic",
-      "start": "2026-12-13T13:00:00",
-      "end": "2026-12-13T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "france",
       "start": "2026-12-13T00:00:00",
       "end": "2026-12-13T22:00:00",
       "regional": false,
@@ -898,32 +912,25 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "slovakia",
-      "start": "2026-12-13T06:00:00",
+      "country": "france",
+      "start": "2026-12-13T00:00:00",
       "end": "2026-12-13T22:00:00",
       "regional": false,
       "info": "Sunday regular ban"
     },
     {
-      "country": "slovenia",
-      "start": "2026-12-13T08:00:00",
+      "country": "czech republic",
+      "start": "2026-12-13T13:00:00",
       "end": "2026-12-13T22:00:00",
-      "regional": true,
-      "info": "Driving ban on certain roads"
-    },
-    {
-      "country": "switzerland",
-      "start": "2026-12-13T00:00:00",
-      "end": "2026-12-13T23:59:00",
       "regional": false,
       "info": "Sunday regular ban"
     },
     {
-      "country": "hungary",
+      "country": "austria",
       "start": "2026-12-13T00:00:00",
       "end": "2026-12-13T22:00:00",
-      "regional": true,
-      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+      "regional": false,
+      "info": "Sunday regular ban"
     },
     {
       "country": "italy",
@@ -933,39 +940,11 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "liechtenstein",
-      "start": "2026-12-13T00:00:00",
-      "end": "2026-12-13T23:59:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
       "country": "luxembourg",
       "start": "2026-12-19T23:30:00",
       "end": "2026-12-19T23:59:00",
       "regional": false,
       "info": "in the direction of Germany"
-    },
-    {
-      "country": "switzerland",
-      "start": "2026-12-19T22:00:00",
-      "end": "2026-12-19T23:59:00",
-      "regional": false,
-      "info": "Saturday regular ban"
-    },
-    {
-      "country": "hungary",
-      "start": "2026-12-19T22:00:00",
-      "end": "2026-12-19T23:59:00",
-      "regional": false,
-      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
-    },
-    {
-      "country": "liechtenstein",
-      "start": "2026-12-19T22:00:00",
-      "end": "2026-12-19T23:59:00",
-      "regional": false,
-      "info": "Saturday regular ban"
     },
     {
       "country": "austria",
@@ -989,39 +968,25 @@
       "info": "in the direction of France"
     },
     {
-      "country": "slovenia",
-      "start": "2026-12-20T08:00:00",
-      "end": "2026-12-20T22:00:00",
-      "regional": true,
-      "info": "Driving ban on certain roads"
-    },
-    {
       "country": "switzerland",
-      "start": "2026-12-20T00:00:00",
-      "end": "2026-12-20T23:59:00",
+      "start": "2026-12-19T22:00:00",
+      "end": "2026-12-19T23:59:00",
       "regional": false,
-      "info": "Sunday regular ban"
+      "info": "Saturday regular ban"
     },
     {
       "country": "hungary",
-      "start": "2026-12-20T00:00:00",
-      "end": "2026-12-20T22:00:00",
-      "regional": true,
+      "start": "2026-12-19T22:00:00",
+      "end": "2026-12-19T23:59:00",
+      "regional": false,
       "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
     },
     {
-      "country": "italy",
-      "start": "2026-12-20T09:00:00",
-      "end": "2026-12-20T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
       "country": "liechtenstein",
-      "start": "2026-12-20T00:00:00",
-      "end": "2026-12-20T23:59:00",
+      "start": "2026-12-19T22:00:00",
+      "end": "2026-12-19T23:59:00",
       "regional": false,
-      "info": "Sunday regular ban"
+      "info": "Saturday regular ban"
     },
     {
       "country": "austria",
@@ -1066,6 +1031,41 @@
       "info": "Sunday regular ban"
     },
     {
+      "country": "slovenia",
+      "start": "2026-12-20T08:00:00",
+      "end": "2026-12-20T22:00:00",
+      "regional": true,
+      "info": "Driving ban on certain roads"
+    },
+    {
+      "country": "switzerland",
+      "start": "2026-12-20T00:00:00",
+      "end": "2026-12-20T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2026-12-20T00:00:00",
+      "end": "2026-12-20T22:00:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "italy",
+      "start": "2026-12-20T09:00:00",
+      "end": "2026-12-20T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2026-12-20T00:00:00",
+      "end": "2026-12-20T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
       "country": "bulgaria",
       "start": "2026-12-23T15:00:00",
       "end": "2026-12-23T20:00:00",
@@ -1073,11 +1073,18 @@
       "info": "• the Trakia Motorway,\n• the Hemus Motorway - on the section from Sofia (km 0) to the roundabout intersection with road I-4 (km 87),\n• the Struma Motorway,\n• national road I-1 on the section from the Simitli junction (km 376) to the Kresna junction on the Struma Motorway (km 402)."
     },
     {
-      "country": "germany",
-      "start": "2026-12-24T00:00:00",
-      "end": "2026-12-24T22:00:00",
+      "country": "liechtenstein",
+      "start": "2026-12-24T22:00:00",
+      "end": "2026-12-24T23:59:00",
       "regional": false,
       "info": "Bank holiday: Christmas Eve"
+    },
+    {
+      "country": "hungary",
+      "start": "2026-12-24T22:00:00",
+      "end": "2026-12-24T23:59:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international"
     },
     {
       "country": "bulgaria",
@@ -1136,6 +1143,13 @@
       "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
     },
     {
+      "country": "germany",
+      "start": "2026-12-24T00:00:00",
+      "end": "2026-12-24T22:00:00",
+      "regional": false,
+      "info": "Bank holiday: Christmas Eve"
+    },
+    {
       "country": "slovakia",
       "start": "2026-12-24T06:00:00",
       "end": "2026-12-24T22:00:00",
@@ -1148,27 +1162,6 @@
       "end": "2026-12-24T23:59:00",
       "regional": false,
       "info": "Bank holiday: Christmas Eve"
-    },
-    {
-      "country": "hungary",
-      "start": "2026-12-24T22:00:00",
-      "end": "2026-12-24T23:59:00",
-      "regional": true,
-      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international"
-    },
-    {
-      "country": "liechtenstein",
-      "start": "2026-12-24T22:00:00",
-      "end": "2026-12-24T23:59:00",
-      "regional": false,
-      "info": "Bank holiday: Christmas Eve"
-    },
-    {
-      "country": "italy",
-      "start": "2026-12-25T09:00:00",
-      "end": "2026-12-25T22:00:00",
-      "regional": false,
-      "info": "Bank holiday: Christmas"
     },
     {
       "country": "austria",
@@ -1234,13 +1227,6 @@
       "info": "Bank holiday: Christmas"
     },
     {
-      "country": "liechtenstein",
-      "start": "2026-12-25T00:00:00",
-      "end": "2026-12-25T23:59:00",
-      "regional": false,
-      "info": "Bank holiday: Christmas"
-    },
-    {
       "country": "slovenia",
       "start": "2026-12-25T08:00:00",
       "end": "2026-12-25T22:00:00",
@@ -1262,6 +1248,20 @@
       "info": "Bank holiday: Christmas / The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international"
     },
     {
+      "country": "italy",
+      "start": "2026-12-25T09:00:00",
+      "end": "2026-12-25T22:00:00",
+      "regional": false,
+      "info": "Bank holiday: Christmas"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2026-12-25T00:00:00",
+      "end": "2026-12-25T23:59:00",
+      "regional": false,
+      "info": "Bank holiday: Christmas"
+    },
+    {
       "country": "liechtenstein",
       "start": "2026-12-26T00:00:00",
       "end": "2026-12-26T23:59:00",
@@ -1269,85 +1269,8 @@
       "info": "Bank holiday: Christmas"
     },
     {
-      "country": "italy",
-      "start": "2026-12-26T09:00:00",
-      "end": "2026-12-26T22:00:00",
-      "regional": false,
-      "info": "Bank holiday: Christmas"
-    },
-    {
-      "country": "hungary",
+      "country": "austria",
       "start": "2026-12-26T00:00:00",
-      "end": "2026-12-26T23:59:00",
-      "regional": true,
-      "info": "Bank holiday: Christmas / The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international"
-    },
-    {
-      "country": "switzerland",
-      "start": "2026-12-26T00:00:00",
-      "end": "2026-12-26T23:59:00",
-      "regional": false,
-      "info": "Bank holiday: Christmas"
-    },
-    {
-      "country": "slovenia",
-      "start": "2026-12-26T08:00:00",
-      "end": "2026-12-26T22:00:00",
-      "regional": true,
-      "info": "Bank holiday: Christmas"
-    },
-    {
-      "country": "slovakia",
-      "start": "2026-12-26T06:00:00",
-      "end": "2026-12-26T22:00:00",
-      "regional": false,
-      "info": "Bank holiday: Christmas"
-    },
-    {
-      "country": "romania",
-      "start": "2026-12-26T06:00:00",
-      "end": "2026-12-26T22:00:00",
-      "regional": true,
-      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
-    },
-    {
-      "country": "poland",
-      "start": "2026-12-26T08:00:00",
-      "end": "2026-12-26T22:00:00",
-      "regional": false,
-      "info": "Bank holiday: Christmas"
-    },
-    {
-      "country": "germany",
-      "start": "2026-12-26T00:00:00",
-      "end": "2026-12-26T22:00:00",
-      "regional": false,
-      "info": "Bank holiday: Christmas"
-    },
-    {
-      "country": "luxembourg",
-      "start": "2026-12-26T00:00:00",
-      "end": "2026-12-26T21:45:00",
-      "regional": false,
-      "info": "in the direction of Germany"
-    },
-    {
-      "country": "luxembourg",
-      "start": "2026-12-26T00:00:00",
-      "end": "2026-12-26T23:59:00",
-      "regional": false,
-      "info": "in the direction of France"
-    },
-    {
-      "country": "france",
-      "start": "2026-12-26T22:00:00",
-      "end": "2026-12-26T23:59:00",
-      "regional": false,
-      "info": "Saturday regular ban"
-    },
-    {
-      "country": "czech republic",
-      "start": "2026-12-26T13:00:00",
       "end": "2026-12-26T22:00:00",
       "regional": false,
       "info": "Bank holiday: Christmas"
@@ -1360,8 +1283,85 @@
       "info": "Bank holiday: Christmas"
     },
     {
-      "country": "austria",
+      "country": "czech republic",
+      "start": "2026-12-26T13:00:00",
+      "end": "2026-12-26T22:00:00",
+      "regional": false,
+      "info": "Bank holiday: Christmas"
+    },
+    {
+      "country": "france",
+      "start": "2026-12-26T22:00:00",
+      "end": "2026-12-26T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "luxembourg",
       "start": "2026-12-26T00:00:00",
+      "end": "2026-12-26T23:59:00",
+      "regional": false,
+      "info": "in the direction of France"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2026-12-26T00:00:00",
+      "end": "2026-12-26T21:45:00",
+      "regional": false,
+      "info": "in the direction of Germany"
+    },
+    {
+      "country": "germany",
+      "start": "2026-12-26T00:00:00",
+      "end": "2026-12-26T22:00:00",
+      "regional": false,
+      "info": "Bank holiday: Christmas"
+    },
+    {
+      "country": "poland",
+      "start": "2026-12-26T08:00:00",
+      "end": "2026-12-26T22:00:00",
+      "regional": false,
+      "info": "Bank holiday: Christmas"
+    },
+    {
+      "country": "romania",
+      "start": "2026-12-26T06:00:00",
+      "end": "2026-12-26T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
+    },
+    {
+      "country": "slovakia",
+      "start": "2026-12-26T06:00:00",
+      "end": "2026-12-26T22:00:00",
+      "regional": false,
+      "info": "Bank holiday: Christmas"
+    },
+    {
+      "country": "slovenia",
+      "start": "2026-12-26T08:00:00",
+      "end": "2026-12-26T22:00:00",
+      "regional": true,
+      "info": "Bank holiday: Christmas"
+    },
+    {
+      "country": "switzerland",
+      "start": "2026-12-26T00:00:00",
+      "end": "2026-12-26T23:59:00",
+      "regional": false,
+      "info": "Bank holiday: Christmas"
+    },
+    {
+      "country": "hungary",
+      "start": "2026-12-26T00:00:00",
+      "end": "2026-12-26T23:59:00",
+      "regional": true,
+      "info": "Bank holiday: Christmas / The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international"
+    },
+    {
+      "country": "italy",
+      "start": "2026-12-26T09:00:00",
       "end": "2026-12-26T22:00:00",
       "regional": false,
       "info": "Bank holiday: Christmas"
@@ -1369,6 +1369,34 @@
     {
       "country": "italy",
       "start": "2026-12-27T09:00:00",
+      "end": "2026-12-27T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2026-12-27T00:00:00",
+      "end": "2026-12-27T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2026-12-27T00:00:00",
+      "end": "2026-12-27T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "croatia",
+      "start": "2026-12-27T12:00:00",
+      "end": "2026-12-27T23:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "czech republic",
+      "start": "2026-12-27T13:00:00",
       "end": "2026-12-27T22:00:00",
       "regional": false,
       "info": "Sunday regular ban"
@@ -1423,34 +1451,6 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "austria",
-      "start": "2026-12-27T00:00:00",
-      "end": "2026-12-27T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "croatia",
-      "start": "2026-12-27T12:00:00",
-      "end": "2026-12-27T23:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "czech republic",
-      "start": "2026-12-27T13:00:00",
-      "end": "2026-12-27T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "liechtenstein",
-      "start": "2026-12-27T00:00:00",
-      "end": "2026-12-27T23:59:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
       "country": "hungary",
       "start": "2026-12-27T00:00:00",
       "end": "2026-12-27T22:00:00",
@@ -1465,6 +1465,20 @@
       "info": "• the Trakia Motorway,\n• the Hemus Motorway - on the section from Sofia (km 0) to the roundabout intersection with road I-4 (km 87),\n• the Struma Motorway,\n• national road I-1 on the section from the Simitli junction (km 376) to the Kresna junction on the Struma Motorway (km 402)."
     },
     {
+      "country": "romania",
+      "start": "2026-12-31T18:00:00",
+      "end": "2026-12-31T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2026-12-31T22:00:00",
+      "end": "2026-12-31T23:59:00",
+      "regional": false,
+      "info": "Driving ban due to New Year's Day"
+    },
+    {
       "country": "hungary",
       "start": "2026-12-31T22:00:00",
       "end": "2026-12-31T23:59:00",
@@ -1472,7 +1486,35 @@
       "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international"
     },
     {
-      "country": "austria",
+      "country": "switzerland",
+      "start": "2026-12-31T22:00:00",
+      "end": "2026-12-31T23:59:00",
+      "regional": false,
+      "info": "Driving ban due to New Year's Day"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2026-12-31T23:30:00",
+      "end": "2026-12-31T23:59:00",
+      "regional": false,
+      "info": "in the direction of Germany"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2026-12-31T21:30:00",
+      "end": "2026-12-31T23:59:00",
+      "regional": false,
+      "info": "in the direction of France"
+    },
+    {
+      "country": "greece",
+      "start": "2026-12-31T15:00:00",
+      "end": "2026-12-31T21:00:00",
+      "regional": true,
+      "info": "Multiple roads might be affected. Please check country page for more details."
+    },
+    {
+      "country": "france",
       "start": "2026-12-31T22:00:00",
       "end": "2026-12-31T23:59:00",
       "regional": false,
@@ -1486,60 +1528,32 @@
       "info": "Driving ban due to New Year's Day"
     },
     {
-      "country": "france",
+      "country": "austria",
       "start": "2026-12-31T22:00:00",
       "end": "2026-12-31T23:59:00",
       "regional": false,
       "info": "Driving ban due to New Year's Day"
     },
     {
-      "country": "greece",
-      "start": "2026-12-31T15:00:00",
-      "end": "2026-12-31T21:00:00",
-      "regional": true,
-      "info": "Multiple roads might be affected. Please check country page for more details."
-    },
-    {
-      "country": "luxembourg",
-      "start": "2026-12-31T21:30:00",
-      "end": "2026-12-31T23:59:00",
-      "regional": false,
-      "info": "in the direction of France"
-    },
-    {
-      "country": "luxembourg",
-      "start": "2026-12-31T23:30:00",
-      "end": "2026-12-31T23:59:00",
-      "regional": false,
-      "info": "in the direction of Germany"
-    },
-    {
-      "country": "romania",
-      "start": "2026-12-31T18:00:00",
-      "end": "2026-12-31T22:00:00",
-      "regional": true,
-      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
-    },
-    {
-      "country": "switzerland",
-      "start": "2026-12-31T22:00:00",
-      "end": "2026-12-31T23:59:00",
-      "regional": false,
-      "info": "Driving ban due to New Year's Day"
-    },
-    {
-      "country": "liechtenstein",
-      "start": "2026-12-31T22:00:00",
-      "end": "2026-12-31T23:59:00",
-      "regional": false,
-      "info": "Driving ban due to New Year's Day"
-    },
-    {
-      "country": "switzerland",
+      "country": "germany",
       "start": "2027-01-01T00:00:00",
-      "end": "2027-01-01T23:59:00",
+      "end": "2027-01-01T22:00:00",
       "regional": false,
       "info": "Bank holiday: New Year’s Day"
+    },
+    {
+      "country": "poland",
+      "start": "2027-01-01T08:00:00",
+      "end": "2027-01-01T22:00:00",
+      "regional": false,
+      "info": "Bank holiday: New Year’s Day"
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-01T00:00:00",
+      "end": "2027-01-01T22:00:00",
+      "regional": true,
+      "info": "Bank holiday: New Year’s Day / The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international"
     },
     {
       "country": "liechtenstein",
@@ -1556,15 +1570,29 @@
       "info": "Bank holiday: New Year’s Day"
     },
     {
-      "country": "hungary",
+      "country": "luxembourg",
       "start": "2027-01-01T00:00:00",
-      "end": "2027-01-01T22:00:00",
-      "regional": true,
-      "info": "Bank holiday: New Year’s Day / The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international"
+      "end": "2027-01-01T21:45:00",
+      "regional": false,
+      "info": "Bank holiday: New Year’s Day"
     },
     {
-      "country": "austria",
+      "country": "greece",
+      "start": "2027-01-01T15:00:00",
+      "end": "2027-01-01T21:00:00",
+      "regional": true,
+      "info": "Multiple roads might be affected. Please check country page for more details."
+    },
+    {
+      "country": "france",
       "start": "2027-01-01T00:00:00",
+      "end": "2027-01-01T22:00:00",
+      "regional": false,
+      "info": "Bank holiday: New Year’s Day"
+    },
+    {
+      "country": "czech republic",
+      "start": "2027-01-01T13:00:00",
       "end": "2027-01-01T22:00:00",
       "regional": false,
       "info": "Bank holiday: New Year’s Day"
@@ -1577,43 +1605,8 @@
       "info": "Bank holiday: New Year’s Day"
     },
     {
-      "country": "czech republic",
-      "start": "2027-01-01T13:00:00",
-      "end": "2027-01-01T22:00:00",
-      "regional": false,
-      "info": "Bank holiday: New Year’s Day"
-    },
-    {
-      "country": "france",
+      "country": "austria",
       "start": "2027-01-01T00:00:00",
-      "end": "2027-01-01T22:00:00",
-      "regional": false,
-      "info": "Bank holiday: New Year’s Day"
-    },
-    {
-      "country": "greece",
-      "start": "2027-01-01T15:00:00",
-      "end": "2027-01-01T21:00:00",
-      "regional": true,
-      "info": "Multiple roads might be affected. Please check country page for more details."
-    },
-    {
-      "country": "luxembourg",
-      "start": "2027-01-01T00:00:00",
-      "end": "2027-01-01T21:45:00",
-      "regional": false,
-      "info": "Bank holiday: New Year’s Day"
-    },
-    {
-      "country": "germany",
-      "start": "2027-01-01T00:00:00",
-      "end": "2027-01-01T22:00:00",
-      "regional": false,
-      "info": "Bank holiday: New Year’s Day"
-    },
-    {
-      "country": "poland",
-      "start": "2027-01-01T08:00:00",
       "end": "2027-01-01T22:00:00",
       "regional": false,
       "info": "Bank holiday: New Year’s Day"
@@ -1640,25 +1633,25 @@
       "info": "Bank holiday: New Year’s Day"
     },
     {
-      "country": "luxembourg",
-      "start": "2027-01-02T21:30:00",
-      "end": "2027-01-02T23:59:00",
+      "country": "switzerland",
+      "start": "2027-01-01T00:00:00",
+      "end": "2027-01-01T23:59:00",
       "regional": false,
-      "info": "in the direction of France"
+      "info": "Bank holiday: New Year’s Day"
     },
     {
-      "country": "luxembourg",
-      "start": "2027-01-02T23:30:00",
+      "country": "austria",
+      "start": "2027-01-02T15:00:00",
       "end": "2027-01-02T23:59:00",
       "regional": false,
-      "info": "in the direction of Germany"
+      "info": "Saturday regular ban"
     },
     {
-      "country": "romania",
-      "start": "2027-01-02T06:00:00",
-      "end": "2027-01-02T22:00:00",
-      "regional": true,
-      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
+      "country": "france",
+      "start": "2027-01-02T22:00:00",
+      "end": "2027-01-02T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
     },
     {
       "country": "slovenia",
@@ -1689,32 +1682,25 @@
       "info": "Saturday regular ban"
     },
     {
-      "country": "austria",
-      "start": "2027-01-02T15:00:00",
+      "country": "luxembourg",
+      "start": "2027-01-02T21:30:00",
       "end": "2027-01-02T23:59:00",
       "regional": false,
-      "info": "Saturday regular ban"
+      "info": "in the direction of France"
     },
     {
-      "country": "france",
-      "start": "2027-01-02T22:00:00",
+      "country": "luxembourg",
+      "start": "2027-01-02T23:30:00",
       "end": "2027-01-02T23:59:00",
       "regional": false,
-      "info": "Saturday regular ban"
+      "info": "in the direction of Germany"
     },
     {
-      "country": "liechtenstein",
-      "start": "2027-01-03T00:00:00",
-      "end": "2027-01-03T23:59:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "austria",
-      "start": "2027-01-03T00:00:00",
-      "end": "2027-01-03T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
+      "country": "romania",
+      "start": "2027-01-02T06:00:00",
+      "end": "2027-01-02T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
     },
     {
       "country": "slovenia",
@@ -1724,6 +1710,13 @@
       "info": "Driving ban on certain roads"
     },
     {
+      "country": "austria",
+      "start": "2027-01-03T00:00:00",
+      "end": "2027-01-03T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
       "country": "croatia",
       "start": "2027-01-03T12:00:00",
       "end": "2027-01-03T23:00:00",
@@ -1731,23 +1724,16 @@
       "info": "Sunday regular ban"
     },
     {
-      "country": "slovakia",
-      "start": "2027-01-03T06:00:00",
+      "country": "czech republic",
+      "start": "2027-01-03T13:00:00",
       "end": "2027-01-03T22:00:00",
       "regional": false,
       "info": "Sunday regular ban"
     },
     {
-      "country": "germany",
+      "country": "france",
       "start": "2027-01-03T00:00:00",
       "end": "2027-01-03T22:00:00",
-      "regional": false,
-      "info": "Sunday regular ban"
-    },
-    {
-      "country": "luxembourg",
-      "start": "2027-01-03T00:00:00",
-      "end": "2027-01-03T21:45:00",
       "regional": false,
       "info": "Sunday regular ban"
     },
@@ -1759,15 +1745,22 @@
       "info": "Multiple roads might be affected. Please check country page for more details."
     },
     {
-      "country": "france",
+      "country": "luxembourg",
+      "start": "2027-01-03T00:00:00",
+      "end": "2027-01-03T21:45:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "germany",
       "start": "2027-01-03T00:00:00",
       "end": "2027-01-03T22:00:00",
       "regional": false,
       "info": "Sunday regular ban"
     },
     {
-      "country": "czech republic",
-      "start": "2027-01-03T13:00:00",
+      "country": "slovakia",
+      "start": "2027-01-03T06:00:00",
       "end": "2027-01-03T22:00:00",
       "regional": false,
       "info": "Sunday regular ban"
@@ -1785,6 +1778,573 @@
       "end": "2027-01-03T22:00:00",
       "regional": true,
       "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-03T00:00:00",
+      "end": "2027-01-03T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "romania",
+      "start": "2027-01-05T18:00:00",
+      "end": "2027-01-05T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions"
+    },
+    {
+      "country": "croatia",
+      "start": "2027-01-05T15:00:00",
+      "end": "2027-01-05T23:00:00",
+      "regional": false,
+      "info": "Driving ban on certain roads"
+    },
+    {
+      "country": "croatia",
+      "start": "2027-01-06T14:00:00",
+      "end": "2027-01-06T23:00:00",
+      "regional": false,
+      "info": "Public holiday: Epiphany"
+    },
+    {
+      "country": "greece",
+      "start": "2027-01-06T15:00:00",
+      "end": "2027-01-06T21:00:00",
+      "regional": true,
+      "info": "Multiple roads might be affected. Please check country page for more details."
+    },
+    {
+      "country": "romania",
+      "start": "2027-01-06T06:00:00",
+      "end": "2027-01-06T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions."
+    },
+    {
+      "country": "slovakia",
+      "start": "2027-01-06T06:00:00",
+      "end": "2027-01-06T22:00:00",
+      "regional": false,
+      "info": "Public holiday: Epiphany"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-06T00:00:00",
+      "end": "2027-01-06T23:59:00",
+      "regional": false,
+      "info": "Public holiday: Epiphany"
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-06T00:00:00",
+      "end": "2027-01-06T22:00:00",
+      "regional": false,
+      "info": "Public holiday: Epiphany"
+    },
+    {
+      "country": "romania",
+      "start": "2027-01-07T06:00:00",
+      "end": "2027-01-07T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions."
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-09T15:00:00",
+      "end": "2027-01-09T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-09T22:00:00",
+      "end": "2027-01-09T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-09T22:00:00",
+      "end": "2027-01-09T23:59:00",
+      "regional": false,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "switzerland",
+      "start": "2027-01-09T22:00:00",
+      "end": "2027-01-09T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-09T23:30:00",
+      "end": "2027-01-09T23:59:00",
+      "regional": false,
+      "info": "in the direction of Germany"
+    },
+    {
+      "country": "france",
+      "start": "2027-01-09T22:00:00",
+      "end": "2027-01-09T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-09T21:30:00",
+      "end": "2027-01-09T23:59:00",
+      "regional": false,
+      "info": "in the direction of France"
+    },
+    {
+      "country": "france",
+      "start": "2027-01-10T00:00:00",
+      "end": "2027-01-10T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-10T00:00:00",
+      "end": "2027-01-10T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-10T00:00:00",
+      "end": "2027-01-10T22:00:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "switzerland",
+      "start": "2027-01-10T00:00:00",
+      "end": "2027-01-10T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "slovenia",
+      "start": "2027-01-10T08:00:00",
+      "end": "2027-01-10T22:00:00",
+      "regional": true,
+      "info": "Driving ban on certain roads"
+    },
+    {
+      "country": "slovakia",
+      "start": "2027-01-10T06:00:00",
+      "end": "2027-01-10T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "germany",
+      "start": "2027-01-10T00:00:00",
+      "end": "2027-01-10T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-10T00:00:00",
+      "end": "2027-01-10T21:45:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "czech republic",
+      "start": "2027-01-10T13:00:00",
+      "end": "2027-01-10T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-10T00:00:00",
+      "end": "2027-01-10T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-16T22:00:00",
+      "end": "2027-01-16T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-16T15:00:00",
+      "end": "2027-01-16T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-16T22:00:00",
+      "end": "2027-01-16T23:59:00",
+      "regional": false,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "switzerland",
+      "start": "2027-01-16T22:00:00",
+      "end": "2027-01-16T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-16T23:30:00",
+      "end": "2027-01-16T23:59:00",
+      "regional": false,
+      "info": "in the direction of Germany"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-16T21:30:00",
+      "end": "2027-01-16T23:59:00",
+      "regional": false,
+      "info": "in the direction of France"
+    },
+    {
+      "country": "france",
+      "start": "2027-01-16T22:00:00",
+      "end": "2027-01-16T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-17T00:00:00",
+      "end": "2027-01-17T21:45:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "france",
+      "start": "2027-01-17T00:00:00",
+      "end": "2027-01-17T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-17T00:00:00",
+      "end": "2027-01-17T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-17T00:00:00",
+      "end": "2027-01-17T22:00:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "switzerland",
+      "start": "2027-01-17T00:00:00",
+      "end": "2027-01-17T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "slovenia",
+      "start": "2027-01-17T08:00:00",
+      "end": "2027-01-17T22:00:00",
+      "regional": true,
+      "info": "Driving ban on certain roads"
+    },
+    {
+      "country": "slovakia",
+      "start": "2027-01-17T06:00:00",
+      "end": "2027-01-17T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "germany",
+      "start": "2027-01-17T00:00:00",
+      "end": "2027-01-17T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-17T00:00:00",
+      "end": "2027-01-17T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "czech republic",
+      "start": "2027-01-17T13:00:00",
+      "end": "2027-01-17T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-23T22:00:00",
+      "end": "2027-01-23T23:59:00",
+      "regional": false,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-23T22:00:00",
+      "end": "2027-01-23T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-23T15:00:00",
+      "end": "2027-01-23T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-23T21:30:00",
+      "end": "2027-01-23T23:59:00",
+      "regional": false,
+      "info": "in the direction of France"
+    },
+    {
+      "country": "france",
+      "start": "2027-01-23T22:00:00",
+      "end": "2027-01-23T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-23T23:30:00",
+      "end": "2027-01-23T23:59:00",
+      "regional": false,
+      "info": "in the direction of Germany"
+    },
+    {
+      "country": "romania",
+      "start": "2027-01-23T18:00:00",
+      "end": "2027-01-23T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions."
+    },
+    {
+      "country": "switzerland",
+      "start": "2027-01-23T22:00:00",
+      "end": "2027-01-23T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "romania",
+      "start": "2027-01-24T06:00:00",
+      "end": "2027-01-24T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions."
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-24T00:00:00",
+      "end": "2027-01-24T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-24T00:00:00",
+      "end": "2027-01-24T22:00:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "switzerland",
+      "start": "2027-01-24T00:00:00",
+      "end": "2027-01-24T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "slovenia",
+      "start": "2027-01-24T08:00:00",
+      "end": "2027-01-24T22:00:00",
+      "regional": true,
+      "info": "Driving ban on certain roads"
+    },
+    {
+      "country": "slovakia",
+      "start": "2027-01-24T06:00:00",
+      "end": "2027-01-24T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-24T00:00:00",
+      "end": "2027-01-24T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "czech republic",
+      "start": "2027-01-24T13:00:00",
+      "end": "2027-01-24T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "france",
+      "start": "2027-01-24T00:00:00",
+      "end": "2027-01-24T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-24T00:00:00",
+      "end": "2027-01-24T21:45:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "germany",
+      "start": "2027-01-24T00:00:00",
+      "end": "2027-01-24T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-30T23:30:00",
+      "end": "2027-01-30T23:59:00",
+      "regional": false,
+      "info": "in the direction of Germany"
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-30T22:00:00",
+      "end": "2027-01-30T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "france",
+      "start": "2027-01-30T22:00:00",
+      "end": "2027-01-30T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-30T15:00:00",
+      "end": "2027-01-30T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-30T21:30:00",
+      "end": "2027-01-30T23:59:00",
+      "regional": false,
+      "info": "in the direction of France"
+    },
+    {
+      "country": "switzerland",
+      "start": "2027-01-30T22:00:00",
+      "end": "2027-01-30T23:59:00",
+      "regional": false,
+      "info": "Saturday regular ban"
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-30T22:00:00",
+      "end": "2027-01-30T23:59:00",
+      "regional": false,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "hungary",
+      "start": "2027-01-31T00:00:00",
+      "end": "2027-01-31T22:00:00",
+      "regional": true,
+      "info": "The above-mentioned restrictions do not apply to vehicles of EURO 3 standard or higher operating in international transport."
+    },
+    {
+      "country": "germany",
+      "start": "2027-01-31T00:00:00",
+      "end": "2027-01-31T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "romania",
+      "start": "2027-01-31T06:00:00",
+      "end": "2027-01-31T22:00:00",
+      "regional": true,
+      "info": "DN7 - Pitești (junction of DN7 and DN7C) - Rm. Vâlcea - Veștem (junction of DN7 and DN1), in both directions."
+    },
+    {
+      "country": "liechtenstein",
+      "start": "2027-01-31T00:00:00",
+      "end": "2027-01-31T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "france",
+      "start": "2027-01-31T00:00:00",
+      "end": "2027-01-31T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "luxembourg",
+      "start": "2027-01-31T00:00:00",
+      "end": "2027-01-31T21:45:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "austria",
+      "start": "2027-01-31T00:00:00",
+      "end": "2027-01-31T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "czech republic",
+      "start": "2027-01-31T13:00:00",
+      "end": "2027-01-31T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "slovakia",
+      "start": "2027-01-31T06:00:00",
+      "end": "2027-01-31T22:00:00",
+      "regional": false,
+      "info": "Sunday regular ban"
+    },
+    {
+      "country": "slovenia",
+      "start": "2027-01-31T08:00:00",
+      "end": "2027-01-31T22:00:00",
+      "regional": true,
+      "info": "Driving ban on certain roads"
+    },
+    {
+      "country": "switzerland",
+      "start": "2027-01-31T00:00:00",
+      "end": "2027-01-31T23:59:00",
+      "regional": false,
+      "info": "Sunday regular ban"
     }
   ]
 }
